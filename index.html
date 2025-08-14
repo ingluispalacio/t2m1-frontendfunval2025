@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practica calificada 2</title>
+    <link href="https://fonts.googleapis.com/css2?family=Motiva+Sans:wght@100;300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="content">
+      <form action="">
+        <h1 class="title">Crear tu cuenta</h1>
+        <div class="content-form">
+          <div class="content-form-group">
+            <label for="">Dirección de correo electrónico</label>
+            <input type="email" name="email" />
+          </div>
+          <div class="content-form-group">
+            <label for="">Confirma tu dirección</label>
+            <input type="email" name="confirmEmail" />
+          </div>
+          <div class="content-form-group">
+            <label for="">País de residencia</label>
+            <select name="paises">
+              <option value="Colombia">Colombia</option>
+              <option value="Perú">Perú</option>
+              <option value="Guatemala">Guatemala</option>
+              <option value="Mexico">Mexico</option>
+              <option value="Ecudador">Ecudador</option>
+              <option value="Argentina">Argentina</option>
+            </select>
+          </div>
+          <div class="content-form-group">
+            <div class="hcaptcha">
+              <div class="human">
+                <input type="checkbox" name="" class="check" />
+                <label for="">Soy humano</label>
+              </div>
+              <img src="./img/hcaptcha.webp" alt="" />
+            </div>
+          </div>
+          <div class="content-terms-and-conditions">
+            <input type="checkbox" name="" />
+            <label for="">Tengo 13 años o más y acepto los términos del 
+              <a href="https://store.steampowered.com/subscriber_agreement/" target="_blank">Acuerdo de Suscriptor a Steam</a> 
+              y la <a href="https://store.steampowered.com/privacy_agreement/" target="_blank">Política de Privacidad de Valve.</a>
+            </label>
+          </div>
+          <button>Continuar</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
